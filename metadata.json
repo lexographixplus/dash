@@ -1,0 +1,5 @@
+{
+  "name": "LexoDash",
+  "description": "A local-first, offline-capable dashboard for managing your apps, projects, tasks, and notes using React and SQLite.",
+  "requestFramePermissions": []
+}
